@@ -1,20 +1,3 @@
-// package config
-
-// import (
-// 	"database/sql"
-// 	_ "github.com/go-sql-driver/mysql"
-// )
-
-// func DBConn() (*sql.DB, error) {
-// 	dbDriver := "mysql"
-// 	dbUser := "root"
-// 	dbPass := ""
-// 	dbName := "db_go_barang"
-
-// 	db, err := sql.Open(dbDriver, dbUser+":"+dbPass+"@/"+dbName)
-// 	return db, err
-// }
-
 package config
 
 import (
